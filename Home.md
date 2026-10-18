@@ -1,0 +1,1 @@
+(url)](https://www.google.com/search?q=hustle+hub+ghana&rlz=1C1MYPO_enGH1174GH1175&oq=hustle+hub+ghana&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIJCAEQIRgKGKABMgkIAhAhGAoYoAEyCQgDECEYChigATIJCAQQIRgKGKABMgkIBRAhGAoYoAEyBwgGECEYnwUyBwgHECEYnwUyBwgIECEYnwUyBwgJECEYjwLSAQg4OTEzajBqN6gCALACAA&sourceid=chrome&source=chrome.ob&ie=UTF-8&safe=active&ssui=on)Welcome to the Nextpath wiki!
